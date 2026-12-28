@@ -22,7 +22,8 @@
   "universities_bvi",
   "universities_100",
   "universities_total",
-  "page_url"
+  "page_url",
+  "codolymp_url"
  ],
  "rows": [
   {
@@ -34,7 +35,8 @@
    "universities_bvi": 108,
    "universities_100": 76,
    "universities_total": 115,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskogo-gosudarstvennogo-universiteta-59"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskogo-gosudarstvennogo-universiteta-59",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskogo-gosudarstvennogo-universiteta-59?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 50,
@@ -45,7 +47,8 @@
    "universities_bvi": 108,
    "universities_100": 75,
    "universities_total": 114,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/lomonosov-50"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/lomonosov-50",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/lomonosov-50?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 8,
@@ -56,7 +59,8 @@
    "universities_bvi": 106,
    "universities_100": 74,
    "universities_total": 114,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vysshaya-proba-8"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vysshaya-proba-8",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/vysshaya-proba-8?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 37,
@@ -67,7 +71,8 @@
    "universities_bvi": 106,
    "universities_100": 77,
    "universities_total": 114,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 52,
@@ -78,7 +83,8 @@
    "universities_bvi": 106,
    "universities_100": 69,
    "universities_total": 109,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/pokori-vorobevy-gory-52"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/pokori-vorobevy-gory-52",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/pokori-vorobevy-gory-52?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 14,
@@ -89,7 +95,8 @@
    "universities_bvi": 101,
    "universities_100": 69,
    "universities_total": 110,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vsesibirskaya-14"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vsesibirskaya-14",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/vsesibirskaya-14?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 34,
@@ -100,7 +107,8 @@
    "universities_bvi": 101,
    "universities_100": 72,
    "universities_total": 108,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnye-predmetnye-federalnogo-gosudarstvennogo-avtonomnogo-34"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnye-predmetnye-federalnogo-gosudarstvennogo-avtonomnogo-34",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnye-predmetnye-federalnogo-gosudarstvennogo-avtonomnogo-34?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 82,
@@ -111,7 +119,8 @@
    "universities_bvi": 100,
    "universities_100": 71,
    "universities_total": 110,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/turnir-m-lomonosova-82"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/turnir-m-lomonosova-82",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/turnir-m-lomonosova-82?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 75,
@@ -122,7 +131,8 @@
    "universities_bvi": 100,
    "universities_100": 59,
    "universities_total": 106,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskaya-75"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskaya-75",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskaya-75?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 54,
@@ -133,7 +143,8 @@
    "universities_bvi": 99,
    "universities_100": 71,
    "universities_total": 109,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 29,
@@ -144,7 +155,8 @@
    "universities_bvi": 98,
    "universities_100": 74,
    "universities_total": 108,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-buduschie-issledovateli-buduschee-nauki-29"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-buduschie-issledovateli-buduschee-nauki-29",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-buduschie-issledovateli-buduschee-nauki-29?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 64,
@@ -155,7 +167,8 @@
    "universities_bvi": 96,
    "universities_100": 63,
    "universities_total": 101,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/otkrytaya-olimpiada-shkolnikov-64"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/otkrytaya-olimpiada-shkolnikov-64",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otkrytaya-olimpiada-shkolnikov-64?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 55,
@@ -166,7 +179,8 @@
    "universities_bvi": 95,
    "universities_100": 66,
    "universities_total": 106,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/shag-buduschee-55"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/shag-buduschee-55",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/shag-buduschee-55?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 70,
@@ -177,7 +191,8 @@
    "universities_bvi": 95,
    "universities_100": 61,
    "universities_total": 103,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 81,
@@ -188,7 +203,8 @@
    "universities_bvi": 93,
    "universities_100": 53,
    "universities_total": 97,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/turnir-gorodov-81"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/turnir-gorodov-81",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/turnir-gorodov-81?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 83,
@@ -199,7 +215,8 @@
    "universities_bvi": 92,
    "universities_100": 67,
    "universities_total": 106,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/universitetskaya-belchonok-83"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/universitetskaya-belchonok-83",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/universitetskaya-belchonok-83?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 43,
@@ -210,7 +227,8 @@
    "universities_bvi": 92,
    "universities_100": 58,
    "universities_total": 102,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/kurchatov-43"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/kurchatov-43",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/kurchatov-43?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 48,
@@ -221,7 +239,8 @@
    "universities_bvi": 90,
    "universities_100": 70,
    "universities_total": 104,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/rggu-48"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/rggu-48",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/rggu-48?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 41,
@@ -232,7 +251,8 @@
    "universities_bvi": 90,
    "universities_100": 61,
    "universities_total": 101,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 22,
@@ -243,7 +263,8 @@
    "universities_bvi": 90,
    "universities_100": 60,
    "universities_total": 100,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-innopolis-open-22"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-innopolis-open-22",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-innopolis-open-22?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 31,
@@ -254,7 +275,8 @@
    "universities_bvi": 90,
    "universities_100": 54,
    "universities_total": 97,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-ya-verchenko-31"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-ya-verchenko-31",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-ya-verchenko-31?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 62,
@@ -265,7 +287,8 @@
    "universities_bvi": 89,
    "universities_100": 56,
    "universities_total": 99,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhvuzovskaya-sibirskogo-federalnogo-okruga-buduschee-62"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhvuzovskaya-sibirskogo-federalnogo-okruga-buduschee-62",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhvuzovskaya-sibirskogo-federalnogo-okruga-buduschee-62?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 61,
@@ -276,7 +299,8 @@
    "universities_bvi": 89,
    "universities_100": 56,
    "universities_total": 98,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/yunosheskoy-matematicheskoy-shkoly-61"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/yunosheskoy-matematicheskoy-shkoly-61",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/yunosheskoy-matematicheskoy-shkoly-61?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 56,
@@ -287,7 +311,8 @@
    "universities_bvi": 89,
    "universities_100": 53,
    "universities_total": 97,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/informatike-programmirovaniyu-56"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/informatike-programmirovaniyu-56",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/informatike-programmirovaniyu-56?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 65,
@@ -298,7 +323,8 @@
    "universities_bvi": 89,
    "universities_100": 53,
    "universities_total": 96,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-65"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-65",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-65?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 49,
@@ -309,7 +335,8 @@
    "universities_bvi": 88,
    "universities_100": 62,
    "universities_total": 101,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/granit-nauki-49"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/granit-nauki-49",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/granit-nauki-49?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 2,
@@ -320,7 +347,8 @@
    "universities_bvi": 88,
    "universities_100": 57,
    "universities_total": 98,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/formula-edinstva-trete-tysyacheletie-2"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/formula-edinstva-trete-tysyacheletie-2",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/formula-edinstva-trete-tysyacheletie-2?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 35,
@@ -331,7 +359,8 @@
    "universities_bvi": 88,
    "universities_100": 49,
    "universities_total": 93,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 15,
@@ -342,7 +371,8 @@
    "universities_bvi": 87,
    "universities_100": 52,
    "universities_total": 95,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vuzovsko-akademicheskaya-informatike-15"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vuzovsko-akademicheskaya-informatike-15",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/vuzovsko-akademicheskaya-informatike-15?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 18,
@@ -353,7 +383,8 @@
    "universities_bvi": 87,
    "universities_100": 48,
    "universities_total": 93,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 58,
@@ -364,7 +395,8 @@
    "universities_bvi": 86,
    "universities_100": 68,
    "universities_total": 100,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/rossiyskoy-akademii-narodnogo-hozyaystva-gosudarstvennoy-58"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/rossiyskoy-akademii-narodnogo-hozyaystva-gosudarstvennoy-58",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/rossiyskoy-akademii-narodnogo-hozyaystva-gosudarstvennoy-58?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 57,
@@ -375,7 +407,8 @@
    "universities_bvi": 85,
    "universities_100": 54,
    "universities_total": 96,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-tehnokubok-57"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-tehnokubok-57",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-tehnokubok-57?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 26,
@@ -386,7 +419,8 @@
    "universities_bvi": 84,
    "universities_100": 66,
    "universities_total": 99,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-uralskogo-federalnogo-universiteta-izumrud-26"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-uralskogo-federalnogo-universiteta-izumrud-26",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-uralskogo-federalnogo-universiteta-izumrud-26?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 66,
@@ -397,7 +431,8 @@
    "universities_bvi": 83,
    "universities_100": 54,
    "universities_total": 94,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-kognitivnye-tehnologii-66"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-kognitivnye-tehnologii-66",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/programmirovaniyu-kognitivnye-tehnologii-66?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 11,
@@ -408,7 +443,8 @@
    "universities_bvi": 83,
    "universities_100": 53,
    "universities_total": 92,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sechenovskaya-11"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sechenovskaya-11",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/sechenovskaya-11?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 17,
@@ -419,7 +455,8 @@
    "universities_bvi": 83,
    "universities_100": 51,
    "universities_total": 92,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/gorodskaya-fizike-17"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/gorodskaya-fizike-17",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/gorodskaya-fizike-17?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 53,
@@ -430,7 +467,8 @@
    "universities_bvi": 82,
    "universities_100": 50,
    "universities_total": 91,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/robofest-53"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/robofest-53",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/robofest-53?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 67,
@@ -441,7 +479,8 @@
    "universities_bvi": 81,
    "universities_100": 68,
    "universities_total": 99,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/regionalnaya-mezhvuzovskaya-ormo-mezhdunarodnym-uchastiem-67"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/regionalnaya-mezhvuzovskaya-ormo-mezhdunarodnym-uchastiem-67",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/regionalnaya-mezhvuzovskaya-ormo-mezhdunarodnym-uchastiem-67?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 32,
@@ -452,7 +491,8 @@
    "universities_bvi": 80,
    "universities_100": 53,
    "universities_total": 91,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-baze-vedomstvennyh-obrazovatelnyh-organizaciy-32"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-baze-vedomstvennyh-obrazovatelnyh-organizaciy-32",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-baze-vedomstvennyh-obrazovatelnyh-organizaciy-32?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 19,
@@ -463,7 +503,8 @@
    "universities_bvi": 80,
    "universities_100": 47,
    "universities_total": 89,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/internet-fizike-19"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/internet-fizike-19",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/internet-fizike-19?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 72,
@@ -474,7 +515,8 @@
    "universities_bvi": 79,
    "universities_100": 65,
    "universities_total": 96,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/plehanovskaya-72"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/plehanovskaya-72",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/plehanovskaya-72?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 9,
@@ -485,7 +527,8 @@
    "universities_bvi": 78,
    "universities_100": 65,
    "universities_total": 99,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/missiya-vypolnima-tvoe-prizvanie-finansist-9"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/missiya-vypolnima-tvoe-prizvanie-finansist-9",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/missiya-vypolnima-tvoe-prizvanie-finansist-9?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 12,
@@ -496,7 +539,8 @@
    "universities_bvi": 78,
    "universities_100": 65,
    "universities_total": 98,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/tolstovskaya-12"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/tolstovskaya-12",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/tolstovskaya-12?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 42,
@@ -507,7 +551,8 @@
    "universities_bvi": 77,
    "universities_100": 68,
    "universities_total": 100,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/okean-znaniy-42"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/okean-znaniy-42",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/okean-znaniy-42?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 51,
@@ -518,7 +563,8 @@
    "universities_bvi": 75,
    "universities_100": 50,
    "universities_total": 88,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/nadezhda-energetiki-51"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/nadezhda-energetiki-51",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/nadezhda-energetiki-51?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 16,
@@ -529,7 +575,8 @@
    "universities_bvi": 73,
    "universities_100": 48,
    "universities_total": 83,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/gercenovskaya-16"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/gercenovskaya-16",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/gercenovskaya-16?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 79,
@@ -540,7 +587,8 @@
    "universities_bvi": 73,
    "universities_100": 45,
    "universities_total": 82,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/tvoy-put-nastoyaschuyu-nauku-79"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/tvoy-put-nastoyaschuyu-nauku-79",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/tvoy-put-nastoyaschuyu-nauku-79?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 71,
@@ -551,7 +599,8 @@
    "universities_bvi": 72,
    "universities_100": 52,
    "universities_total": 86,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/pirogovskaya-himii-biologii-71"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/pirogovskaya-himii-biologii-71",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/pirogovskaya-himii-biologii-71?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 73,
@@ -562,7 +611,8 @@
    "universities_bvi": 71,
    "universities_100": 58,
    "universities_total": 91,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/regionalnyy-konkurs-chelyabinskogo-universitetskogo-obrazovatelnogo-73"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/regionalnyy-konkurs-chelyabinskogo-universitetskogo-obrazovatelnogo-73",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/regionalnyy-konkurs-chelyabinskogo-universitetskogo-obrazovatelnogo-73?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 68,
@@ -573,7 +623,8 @@
    "universities_bvi": 69,
    "universities_100": 49,
    "universities_total": 82,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/himicheskaya-68"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/himicheskaya-68",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/himicheskaya-68?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 46,
@@ -584,7 +635,8 @@
    "universities_bvi": 67,
    "universities_100": 41,
    "universities_total": 74,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/himii-himicheskoy-tehnologii-potomki-mendeleeva-46"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/himii-himicheskoy-tehnologii-potomki-mendeleeva-46",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/himii-himicheskoy-tehnologii-potomki-mendeleeva-46?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 5,
@@ -595,7 +647,8 @@
    "universities_bvi": 66,
    "universities_100": 42,
    "universities_total": 71,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdisciplinarnaya-8-11-klassov-nacionalnaya-5"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdisciplinarnaya-8-11-klassov-nacionalnaya-5",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdisciplinarnaya-8-11-klassov-nacionalnaya-5?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 4,
@@ -606,7 +659,8 @@
    "universities_bvi": 64,
    "universities_100": 47,
    "universities_total": 76,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/akademicheskaya-vernadskogo-4"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/akademicheskaya-vernadskogo-4",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/akademicheskaya-vernadskogo-4?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 13,
@@ -617,7 +671,8 @@
    "universities_bvi": 63,
    "universities_100": 35,
    "universities_total": 68,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vserossiyskiy-konkurs-nauchnyh-rabot-yunior-13"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/vserossiyskiy-konkurs-nauchnyh-rabot-yunior-13",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/vserossiyskiy-konkurs-nauchnyh-rabot-yunior-13?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 24,
@@ -628,7 +683,8 @@
    "universities_bvi": 62,
    "universities_100": 40,
    "universities_total": 71,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-evraziyskaya-lingvisticheskaya-24"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-evraziyskaya-lingvisticheskaya-24",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-evraziyskaya-lingvisticheskaya-24?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 33,
@@ -639,7 +695,8 @@
    "universities_bvi": 60,
    "universities_100": 41,
    "universities_total": 71,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-himicheskaya-akademika-p-d-33"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-himicheskaya-akademika-p-d-33",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-himicheskaya-akademika-p-d-33?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 44,
@@ -650,7 +707,8 @@
    "universities_bvi": 59,
    "universities_100": 47,
    "universities_total": 70,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mgimo-mid-rossii-44"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mgimo-mid-rossii-44",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mgimo-mid-rossii-44?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 69,
@@ -661,7 +719,8 @@
    "universities_bvi": 59,
    "universities_100": 40,
    "universities_total": 69,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-gazprom-69"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-gazprom-69",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-gazprom-69?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 36,
@@ -672,7 +731,8 @@
    "universities_bvi": 59,
    "universities_100": 32,
    "universities_total": 63,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mnogoprofilnaya-inzhenernaya-zvezda-36"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mnogoprofilnaya-inzhenernaya-zvezda-36",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogoprofilnaya-inzhenernaya-zvezda-36?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 7,
@@ -683,7 +743,8 @@
    "universities_bvi": 58,
    "universities_100": 40,
    "universities_total": 69,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/iskusstvennomu-intellektu-vozmozhnostyu-uchastiya-inostrannyh-7"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/iskusstvennomu-intellektu-vozmozhnostyu-uchastiya-inostrannyh-7",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/iskusstvennomu-intellektu-vozmozhnostyu-uchastiya-inostrannyh-7?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 27,
@@ -694,7 +755,8 @@
    "universities_bvi": 57,
    "universities_100": 39,
    "universities_total": 69,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-pravu-femida-27"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-pravu-femida-27",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-pravu-femida-27?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 23,
@@ -705,7 +767,8 @@
    "universities_bvi": 55,
    "universities_100": 33,
    "universities_total": 58,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-finansovoy-bezopasnosti-23"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-finansovoy-bezopasnosti-23",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-finansovoy-bezopasnosti-23?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 47,
@@ -716,7 +779,8 @@
    "universities_bvi": 54,
    "universities_100": 31,
    "universities_total": 60,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/ekonomike-ramkah-mezhdunarodnogo-ekonomicheskogo-festivalya-47"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/ekonomike-ramkah-mezhdunarodnogo-ekonomicheskogo-festivalya-47",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/ekonomike-ramkah-mezhdunarodnogo-ekonomicheskogo-festivalya-47?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 20,
@@ -727,7 +791,8 @@
    "universities_bvi": 53,
    "universities_100": 26,
    "universities_total": 56,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/kutafinskaya-pravu-20"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/kutafinskaya-pravu-20",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/kutafinskaya-pravu-20?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 1,
@@ -738,7 +803,8 @@
    "universities_bvi": 48,
    "universities_100": 38,
    "universities_total": 59,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/finatlon-starsheklassnikov-finansovoy-gramotnosti-ustoychivomu-1"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/finatlon-starsheklassnikov-finansovoy-gramotnosti-ustoychivomu-1",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/finatlon-starsheklassnikov-finansovoy-gramotnosti-ustoychivomu-1?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 63,
@@ -749,7 +815,8 @@
    "universities_bvi": 47,
    "universities_100": 26,
    "universities_total": 53,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/severo-kavkazskogo-federalnogo-universiteta-sredi-63"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/severo-kavkazskogo-federalnogo-universiteta-sredi-63",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/severo-kavkazskogo-federalnogo-universiteta-sredi-63?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 74,
@@ -760,7 +827,8 @@
    "universities_bvi": 47,
    "universities_100": 20,
    "universities_total": 49,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskaya-astronomicheskaya-74"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskaya-astronomicheskaya-74",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/sankt-peterburgskaya-astronomicheskaya-74?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 60,
@@ -771,7 +839,8 @@
    "universities_bvi": 46,
    "universities_100": 26,
    "universities_total": 53,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/federalnogo-gosudarstvennogo-byudzhetnogo-obrazovatelnogo-uchrezhdeniya-60"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/federalnogo-gosudarstvennogo-byudzhetnogo-obrazovatelnogo-uchrezhdeniya-60",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/federalnogo-gosudarstvennogo-byudzhetnogo-obrazovatelnogo-uchrezhdeniya-60?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 80,
@@ -782,7 +851,8 @@
    "universities_bvi": 46,
    "universities_100": 22,
    "universities_total": 48,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/televizionnaya-gumanitarnaya-umnicy-umniki-80"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/televizionnaya-gumanitarnaya-umnicy-umniki-80",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/televizionnaya-gumanitarnaya-umnicy-umniki-80?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 10,
@@ -793,7 +863,8 @@
    "universities_bvi": 45,
    "universities_100": 23,
    "universities_total": 51,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/yuridicheskie-vysoty-10"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/yuridicheskie-vysoty-10",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/yuridicheskie-vysoty-10?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 39,
@@ -804,7 +875,8 @@
    "universities_bvi": 45,
    "universities_100": 24,
    "universities_total": 49,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/oboronno-tehnicheskaya-39"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/oboronno-tehnicheskaya-39",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/oboronno-tehnicheskaya-39?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 6,
@@ -815,7 +887,8 @@
    "universities_bvi": 43,
    "universities_100": 22,
    "universities_total": 46,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/agrogenetike-starshih-klassov-innagrika-6"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/agrogenetike-starshih-klassov-innagrika-6",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/agrogenetike-starshih-klassov-innagrika-6?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 76,
@@ -826,7 +899,8 @@
    "universities_bvi": 37,
    "universities_100": 31,
    "universities_total": 48,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/severo-vostochnaya-76"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/severo-vostochnaya-76",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/severo-vostochnaya-76?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 38,
@@ -837,7 +911,8 @@
    "universities_bvi": 33,
    "universities_100": 10,
    "universities_total": 34,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-geologii-38"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-geologii-38",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-geologii-38?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 40,
@@ -848,7 +923,8 @@
    "universities_bvi": 29,
    "universities_100": 22,
    "universities_total": 36,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/obscherossiyskaya-osnovy-pravoslavnoy-kultury-40"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/obscherossiyskaya-osnovy-pravoslavnoy-kultury-40",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/obscherossiyskaya-osnovy-pravoslavnoy-kultury-40?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 25,
@@ -859,7 +935,8 @@
    "universities_bvi": 14,
    "universities_100": 5,
    "universities_total": 16,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-iskusstvo-grafiki-25"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-iskusstvo-grafiki-25",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-iskusstvo-grafiki-25?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 28,
@@ -870,7 +947,8 @@
    "universities_bvi": 13,
    "universities_100": 5,
    "universities_total": 15,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-arhitektura-iskusstvo-kompleksu-predmetov-28"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-arhitektura-iskusstvo-kompleksu-predmetov-28",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-arhitektura-iskusstvo-kompleksu-predmetov-28?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 30,
@@ -881,7 +959,8 @@
    "universities_bvi": 13,
    "universities_100": 6,
    "universities_total": 15,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-e-tatlina-30"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-e-tatlina-30",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhregionalnaya-e-tatlina-30?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 45,
@@ -892,7 +971,8 @@
    "universities_bvi": 12,
    "universities_100": 3,
    "universities_total": 14,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/kompleksu-predmetov-kultura-iskusstvo-45"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/kompleksu-predmetov-kultura-iskusstvo-45",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/kompleksu-predmetov-kultura-iskusstvo-45?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 78,
@@ -903,7 +983,8 @@
    "universities_bvi": 11,
    "universities_100": 2,
    "universities_total": 13,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/stroganovskaya-78"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/stroganovskaya-78",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/stroganovskaya-78?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 77,
@@ -914,7 +995,8 @@
    "universities_bvi": 10,
    "universities_100": 4,
    "universities_total": 11,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sibirskaya-mezhregionalnaya-arhitekturno-dizaynerskoe-tvorchestvo-77"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/sibirskaya-mezhregionalnaya-arhitekturno-dizaynerskoe-tvorchestvo-77",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/sibirskaya-mezhregionalnaya-arhitekturno-dizaynerskoe-tvorchestvo-77?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 3,
@@ -925,7 +1007,8 @@
    "universities_bvi": 9,
    "universities_100": 3,
    "universities_total": 12,
-   "page_url": "https://codolymp.ru/postuplenie/olimpiada/xviii-yuzhno-rossiyskaya-mezhregionalnaya-arhitektura-3"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/xviii-yuzhno-rossiyskaya-mezhregionalnaya-arhitektura-3",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/xviii-yuzhno-rossiyskaya-mezhregionalnaya-arhitektura-3?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   },
   {
    "n": 21,
@@ -936,7 +1019,8 @@
    "universities_bvi": 2,
    "universities_100": 0,
    "universities_total": 2,
-   "page_url": "https://codolymp.ru/postuplenie/bvi-po-olimpiadam"
+   "page_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-muzykalnaya-21",
+   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mezhdunarodnaya-muzykalnaya-21?utm_source=opendata&utm_medium=referral&utm_campaign=benefits"
   }
  ]
 }
