@@ -9809,9 +9809,9 @@
   "name": "Объединенная межвузовская олимпиада школьников",
   "kind": "регистрация",
   "stage": "",
-  "when": "Заочный отбор и регистрация по математике пройдут в январе 2027. Точные дни, правила допуска и ссылку на запись оргкомитет пока не опубликовал. Следите за объявлением на сайте ОММО.",
+  "when": "Математика: регистрация и заочный первый тур в январе 2027 года. Точные дни, правила допуска и адрес записи ещё не опубликованы. Очный финал 31 января в 10:00 МСК. По физике отдельный график.",
   "confirmed": "нет",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olympiads.mccme.ru/ommo/27/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -9823,7 +9823,7 @@
   "stage": "Регистрация и первый тур, заочно",
   "when": "январь 2027; точные дни и часы пока не опубликованы",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olympiads.mccme.ru/ommo/27/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -9833,9 +9833,9 @@
   "name": "Объединенная межвузовская олимпиада школьников",
   "kind": "этап",
   "stage": "Финальный тур, очный",
-  "when": "31 января 2027, 10:00 МСК",
+  "when": "31 января 2027, 10:00 МСК; список мест будет доступен в январе",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olympiads.mccme.ru/ommo/27/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -9847,7 +9847,7 @@
   "stage": "Результаты и апелляции",
   "when": "результаты 22–23 марта, апелляции до 26 марта (сезон 2025/26)",
   "confirmed": "нет",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olympiads.mccme.ru/ommo/27/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/obedinennaya-mezhvuzovskaya-41?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
