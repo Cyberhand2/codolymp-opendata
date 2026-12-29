@@ -3653,9 +3653,9 @@
   "name": "Инженерная олимпиада школьников",
   "kind": "регистрация",
   "stage": "",
-  "when": "Дистанционный отбор Инженерной олимпиады: 10–28 декабря 2026, до 23:59 МСК. В личном кабинете выберите олимпиаду в разделе «Конкурсы и олимпиады». Отдельная регистрация не нужна. На одну попытку даётся до трёх часов. Если участвовали в нескольких турах, зачтут лучший результат.",
+  "when": "Дистанционный отбор Инженерной олимпиады проходил с 10 по 28 декабря 2026 года. Приём работ завершился в 23:59 МСК. Отдельная регистрация не требовалась.",
   "confirmed": "да",
-  "checked_on": "2026-10-17",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/about",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3667,7 +3667,7 @@
   "stage": "Подведение итогов отборочных этапов",
   "when": "январь (в графике организатора стоит «январь 2025» — опечатка организатора, сезон 2025/26)",
   "confirmed": "нет",
-  "checked_on": "2026-10-17",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/about",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3679,7 +3679,7 @@
   "stage": "Подведение итогов заключительного этапа",
   "when": "апрель 2026 (сезон 2025/26)",
   "confirmed": "нет",
-  "checked_on": "2026-10-17",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/about",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3691,7 +3691,7 @@
   "stage": "Дистанционный отбор Инженерной олимпиады",
   "when": "10–28 декабря 2026, до 23:59 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-17",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/distantsionnyy-otbor-prodlen-do-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3701,9 +3701,9 @@
   "name": "Инженерная олимпиада школьников",
   "kind": "регистрация",
   "stage": "",
-  "when": "Дистанционный отбор Инженерной олимпиады: 10–28 декабря 2026, до 23:59 МСК. В личном кабинете выберите олимпиаду в разделе «Конкурсы и олимпиады». Отдельная регистрация не нужна. На одну попытку даётся до трёх часов. Если участвовали в нескольких турах, зачтут лучший результат.",
+  "when": "Дистанционный отбор Инженерной олимпиады проходил с 10 по 28 декабря 2026 года. Приём работ завершился в 23:59 МСК. Отдельная регистрация не требовалась.",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3715,7 +3715,7 @@
   "stage": "Очный отбор по физике",
   "when": "11 октября 2026, 10:00 местного времени; тур завершён",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3727,7 +3727,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Арзамас",
   "when": "28 ноября 2026, 10:00 местного времени; Арзамасский политехнический институт, ул. Калинина, 19",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3739,7 +3739,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Белгород",
   "when": "28 ноября 2026, 10:00 местного времени; БГТУ им. Шухова, г. Белгород, ул. Костюкова, 46",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3751,7 +3751,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Брянск",
   "when": "28 ноября 2026, 10:00 местного времени; ГБОУ «Брянский городской лицей №1 имени А. С. Пушкина», г. Брянск, ул. Советская, д. 98",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3763,7 +3763,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Владимир",
   "when": "28 ноября 2026, 10:00 местного времени; ВлГУ им. Столетовых, г. Владимир, проспект Строителей 3/7, к.3",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3775,7 +3775,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Воронеж",
   "when": "28 ноября 2026, 10:00 местного времени; ВГУ, г. Воронеж, Университетская площадь, 1, главный учебный корпус",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3787,7 +3787,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Глазов",
   "when": "28 ноября 2026, 10:00 местного времени; МБОУ \"ФМЛ\", г. Глазов, ул. Кирова, 49",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3799,7 +3799,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Дзержинск",
   "when": "28 ноября 2026, 10:00 местного времени; Дзержинский политехнический институт, ул. Гайдара, 49",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3811,7 +3811,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Иваново",
   "when": "28 ноября 2026, 10:00 местного времени; Лицей №33, г. Иваново, ул. Багаева, 38/17. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3823,7 +3823,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Иркутск",
   "when": "28 ноября 2026, 10:00 местного времени; Лицей №36 ОАО \"РЖД\", г. Иркутск, ул. Профсоюзная, 3",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3835,7 +3835,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Казань",
   "when": "28 ноября 2026, 10:00 местного времени; КНИТУ-КАИ, г. Казань, ул. Четаева, 18а",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3847,7 +3847,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Калининград",
   "when": "28 ноября 2026, 10:00 местного времени; БФУ им. Канта, г. Калининград, ул. Ал. Невского, 14, корпус № 1",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3859,7 +3859,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Киров",
   "when": "29 ноября 2026, 15:30 местного времени; ЦДООШ, г. Киров, Октябрьский проспект, 87а",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3871,7 +3871,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Красноярск",
   "when": "28 ноября 2026, 14:30 местного времени; Физико-математическая школа СФУ, г. Красноярск, ул. Борисова, 5",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3883,7 +3883,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Мурманск",
   "when": "28 ноября 2026, 10:00 местного времени; Мурманский международный лицей, г. Мурманск, Ледокольный пр., 23",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3895,7 +3895,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Нижний Новгород",
   "when": "28 ноября 2026, 10:00 местного времени; 6-й корпус НГТУ, г. Нижний Новгород, ул. Казанское шоссе, 12",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3907,7 +3907,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Новосибирск",
   "when": "28 ноября 2026, 14:00 местного времени; НГТУ, г. Новосибирск, пр. Карла Маркса, 20, корпус 6 (), корпус 2 (математика)",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3919,7 +3919,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Омск",
   "when": "28 ноября 2026, 13:00 местного времени; БОУ города Омска \"Лицей №64, г. Омск, ул. Чкалова, 3",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3931,7 +3931,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Оренбург",
   "when": "28 ноября 2026, 12:00 местного времени; МОАУ ФМЛ, г. Оренбург, ул. Советская, 24",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3943,7 +3943,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Пермь",
   "when": "28 ноября 2026, 12:00 местного времени; Школа №146, г. Пермь, ул. Уральская, 110 ОБЯЗАТЕЛЬНО ВТОРАЯ ОБУВЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3955,7 +3955,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Псков",
   "when": "28 ноября 2026, 10:00 местного времени; ПГУ, г. Псков, ул. Льва Толстого, д. 6а (вход со стороны ул. Плехановский Посад)",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3967,7 +3967,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Рязань",
   "when": "28 ноября 2026, 12:00 местного времени; Школа №39 \"Центр физико-математического образования\", г. Рязань, ул. Первомайский проспект, д.62 к.1",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3979,7 +3979,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Самара",
   "when": "28 ноября 2026, 14:00 местного времени; Самарский региональный центр для одаренных детей, г. Самара, ул. Черемшанская, 70",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -3991,7 +3991,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Саранск",
   "when": "28 ноября 2026, 10:00 местного времени; ГБОУ РМ \"Республиканский лицей\", г. Саранск, ул. Московская, 46",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4003,7 +4003,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Сергиев Посад",
   "when": "28 ноября 2026, 10:00 местного времени; ГБОУ МО СП ФМЛ, Московская область, Сергиево-Посадский городской округ, город Сергиев Посад, микрорайон Семхоз, улица Хотьковская, дом 33в.",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4015,7 +4015,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Смоленск",
   "when": "28 ноября 2026, 10:00 местного времени; СФ МЭИ, г. Смоленск, Энергетический пр., 1",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4027,7 +4027,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Сириус",
   "when": "28 ноября 2026, 10:00 местного времени; Краснодарский край, федеральная территория Сириус,ул. Международная, 10",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4039,7 +4039,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Ставрополь",
   "when": "28 ноября 2026, 09:00 местного времени; Региональный центр «Сириус 26», г. Ставрополь, ул. Артема, 6",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4051,7 +4051,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Тамбов",
   "when": "28 ноября 2026, 12:00 местного времени; Лицей №14, г. Тамбов, ул. Мичуринская, 112 В",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4063,7 +4063,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Тула",
   "when": "28 ноября 2026, 14:00 местного времени; Лицей №2, г. Тула, ул. Галкина, дом 14",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4075,7 +4075,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Тюмень",
   "when": "28 ноября 2026, 10:00 местного времени; Физико-математическая школа, г. Тюмень, ул. 30 лет Победы, 102",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4087,7 +4087,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Удомля",
   "when": "28 ноября 2026, 10:00 местного времени; МБОУ УСОШ №4, г. Удомля, пер. Автодорожный, д. 1а",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4099,7 +4099,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Усть-Лабинск",
   "when": "28 ноября 2026, 10:00 местного времени; Первый университетский лицей имени Н.И. Лобачевского, г. Усть-Лабинск, ул. им. Марии Овсянниковой, д. 20",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4111,7 +4111,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Уфа",
   "when": "28 ноября 2026, 12:00 местного времени; УУНиТ, г. Уфа, ул. Заки Валиди, 32. Вход только через физмат-корпус!",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4123,7 +4123,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Чебоксары",
   "when": "28 ноября 2026, 10:00 местного времени; МАОУ \"Лицей №3\", г. Чебоксары, ул.139 стрелковой дивизии, 12. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4135,7 +4135,7 @@
   "stage": "Очный отбор Инженерной олимпиады: Челябинск",
   "when": "28 ноября 2026, 15:00 местного времени; Физико-математический лицей № 31, г. Челябинск, ул. Володарского, 18",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4147,7 +4147,7 @@
   "stage": "Опубликованы баллы очного регионального отбора: Инженерная олимпиада",
   "when": "24 декабря 2026",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4159,7 +4159,7 @@
   "stage": "Запрос на пересканирование работы: Инженерная олимпиада",
   "when": "25 декабря 2026, до 17:00 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4171,8 +4171,20 @@
   "stage": "Апелляция по очному региональному отбору: Инженерная олимпиада",
   "when": "26 декабря 2026, до 17:00 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-2026",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 18,
+  "order_n": 13,
+  "name": "Инженерная олимпиада школьников",
+  "kind": "этап",
+  "stage": "Оставшиеся баллы очного отбора (Инженерная олимпиада)",
+  "when": "28 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -4183,7 +4195,7 @@
   "stage": "Запрос на пересканирование (результаты от 28 декабря): Инженерная олимпиада",
   "when": "29 декабря 2026, до 14:00 МСК; Владимир — все классы, Казань, Киров, Новосибирск, Омск и Уфа — 9 класс (результаты от 28 декабря)",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -4195,8 +4207,32 @@
   "stage": "Апелляция (результаты от 28 декабря): Инженерная олимпиада",
   "when": "30 декабря 2026, до 14:00 МСК; Владимир — все классы, Казань, Киров, Новосибирск, Омск и Уфа — 9 класс (результаты от 28 декабря)",
   "confirmed": "да",
-  "checked_on": "2026-10-14",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 18,
+  "order_n": 13,
+  "name": "Инженерная олимпиада школьников",
+  "kind": "этап",
+  "stage": "Итоги отбора Инженерной олимпиады",
+  "when": "до 31 января 2027",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/engineering/stages/qualification",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 18,
+  "order_n": 13,
+  "name": "Инженерная олимпиада школьников",
+  "kind": "этап",
+  "stage": "Финал Инженерной олимпиады",
+  "when": "31 января 2027",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/engineering/stages/final",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -17033,9 +17069,9 @@
   "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
   "kind": "регистрация",
   "stage": "",
-  "when": "Дистанционный отбор Росатома по физике и математике: 10–28 декабря 2026, до 23:59 МСК. В личном кабинете выберите олимпиаду в разделе «Конкурсы и олимпиады». Отдельная регистрация не нужна. На одну попытку даётся до трёх часов. Если участвовали в нескольких турах, зачтут лучший результат.",
+  "when": "Дистанционный отбор по физике и математике проходил с 10 по 28 декабря 2026 года. Приём работ завершился в 23:59 МСК. Отдельная регистрация не требовалась.",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/about",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17047,7 +17083,7 @@
   "stage": "Очный отбор: Арзамас, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Арзамасский политехнический институт, ул. Калинина, 19",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17059,7 +17095,7 @@
   "stage": "Очный отбор: Белгород, математика",
   "when": "29 ноября 2026, 10:00 местного времени; БГТУ им. Шухова, г. Белгород, ул. Костюкова, 46",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17071,7 +17107,7 @@
   "stage": "Очный отбор: Брянск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; ГБОУ «Брянский городской лицей №1 имени А. С. Пушкина», г. Брянск, ул. Советская, д. 98",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17083,7 +17119,7 @@
   "stage": "Очный отбор: Владимир, математика",
   "when": "29 ноября 2026, 10:00 местного времени; ВлГУ им. Столетовых, г. Владимир, проспект Строителей 3/7, к.3",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17095,7 +17131,7 @@
   "stage": "Очный отбор: Воронеж, математика",
   "when": "29 ноября 2026, 10:00 местного времени; ВГУ, г. Воронеж, Университетская площадь, 1, главный учебный корпус",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17107,7 +17143,7 @@
   "stage": "Очный отбор: Глазов, математика",
   "when": "29 ноября 2026, 10:00 местного времени; МБОУ \"ФМЛ\", г. Глазов, ул. Кирова, 49",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17119,7 +17155,7 @@
   "stage": "Очный отбор: Дзержинск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Дзержинский политехнический институт, ул. Гайдара, 49",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17131,7 +17167,7 @@
   "stage": "Очный отбор: Иваново, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Лицей №33, г. Иваново, ул. Багаева, 38/17. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17143,7 +17179,7 @@
   "stage": "Очный отбор: Иркутск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Лицей №36 ОАО \"РЖД\", г. Иркутск, ул. Профсоюзная, 3",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17155,7 +17191,7 @@
   "stage": "Очный отбор: Казань, математика",
   "when": "29 ноября 2026, 10:00 местного времени; КНИТУ-КАИ, г. Казань, ул. Четаева, 18а",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17167,7 +17203,7 @@
   "stage": "Очный отбор: Калининград, математика",
   "when": "29 ноября 2026, 10:00 местного времени; БФУ им. Канта, г. Калининград, ул. Ал. Невского, 14, корпус № 1",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17179,7 +17215,7 @@
   "stage": "Очный отбор: Киров, математика",
   "when": "28 ноября 2026, время уточняется; ЦДООШ, г. Киров, Октябрьский проспект, 87а",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17191,7 +17227,7 @@
   "stage": "Очный отбор: Красноярск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Физико-математическая школа СФУ, г. Красноярск, ул. Борисова, 5",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17203,7 +17239,7 @@
   "stage": "Очный отбор: Мурманск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Мурманский международный лицей, г. Мурманск, Ледокольный пр., 23",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17215,7 +17251,7 @@
   "stage": "Очный отбор: Нижний Новгород, математика",
   "when": "29 ноября 2026, 10:00 местного времени; 6-й корпус НГТУ, г. Нижний Новгород, ул. Казанское шоссе, 12",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17227,7 +17263,7 @@
   "stage": "Очный отбор: Новосибирск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; НГТУ, г. Новосибирск, пр. Карла Маркса, 20, корпус 6 (физика), корпус 2 (математика)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17239,7 +17275,7 @@
   "stage": "Очный отбор: Омск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; БОУ города Омска \"Лицей №64, г. Омск, ул. Чкалова, 3",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17251,7 +17287,7 @@
   "stage": "Очный отбор: Оренбург, математика",
   "when": "29 ноября 2026, 10:00 местного времени; МОАУ ФМЛ, г. Оренбург, ул. Советская, 24",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17263,7 +17299,7 @@
   "stage": "Очный отбор: Пермь, математика",
   "when": "29 ноября 2026, 12:00 местного времени; Школа №146, г. Пермь, ул. Уральская, 110 ОБЯЗАТЕЛЬНО ВТОРАЯ ОБУВЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17275,7 +17311,7 @@
   "stage": "Очный отбор: Псков, математика",
   "when": "29 ноября 2026, 10:00 местного времени; ПГУ, г. Псков, ул. Льва Толстого, д. 6а (вход со стороны ул. Плехановский Посад)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17287,7 +17323,7 @@
   "stage": "Очный отбор: Рязань, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Школа №39 \"Центр физико-математического образования\", г. Рязань, ул. Первомайский проспект, д.62 к.1",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17299,7 +17335,7 @@
   "stage": "Очный отбор: Самара, математика",
   "when": "29 ноября 2026, 11:00 местного времени; Самарский региональный центр для одаренных детей, г. Самара, ул. Черемшанская, 70",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17311,7 +17347,7 @@
   "stage": "Очный отбор: Саранск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; ГБОУ РМ \"Республиканский лицей\", г. Саранск, ул. Московская, 46",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17323,7 +17359,7 @@
   "stage": "Очный отбор: Сергиев Посад, математика",
   "when": "29 ноября 2026, 10:00 местного времени; ГБОУ МО СП ФМЛ, Московская область, Сергиево-Посадский городской округ, город Сергиев Посад, микрорайон Семхоз, улица Хотьковская, дом 33в. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17335,7 +17371,7 @@
   "stage": "Очный отбор: Смоленск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; СФ МЭИ, г. Смоленск, Энергетический пр., 1",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17347,7 +17383,7 @@
   "stage": "Очный отбор: Сириус, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Краснодарский край, федеральная территория Сириус,ул. Международная, 10. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17359,7 +17395,7 @@
   "stage": "Очный отбор: Ставрополь, математика",
   "when": "29 ноября 2026, 09:00 местного времени; г. Ставрополь, ул. Мира, 460 (физика: 7-8 классы); Региональный центр \"Сириус 26\", г. Ставрополь, ул. Артема, 6 (физика: 9-11 классы, математика: все классы)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17371,7 +17407,7 @@
   "stage": "Очный отбор: Тамбов, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Лицей №14, г. Тамбов, ул. Мичуринская, 112 В",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17383,7 +17419,7 @@
   "stage": "Очный отбор: Тула, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Лицей №2, г. Тула, ул. Галкина, дом 14",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17395,7 +17431,7 @@
   "stage": "Очный отбор: Тюмень, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Физико-математическая школа, г. Тюмень, ул. 30 лет Победы, 102. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17407,7 +17443,7 @@
   "stage": "Очный отбор: Удомля, математика",
   "when": "29 ноября 2026, 10:00 местного времени; МБОУ УСОШ №4, г. Удомля, пер. Автодорожный, д. 1а",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17419,7 +17455,7 @@
   "stage": "Очный отбор: Усть-Лабинск, математика",
   "when": "29 ноября 2026, 10:00 местного времени; Первый университетский лицей имени Н.И. Лобачевского, г. Усть-Лабинск, ул. им. Марии Овсянниковой, д. 20",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17431,7 +17467,7 @@
   "stage": "Очный отбор: Уфа, математика",
   "when": "29 ноября 2026, 12:00 местного времени; УУНиТ, г. Уфа, ул. Карла Маркса, д 12, к. 9, вход со стороны Гостиного двора. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17443,7 +17479,7 @@
   "stage": "Очный отбор: Чебоксары, математика",
   "when": "29 ноября 2026, 10:00 местного времени; МАОУ \"Лицей №3\", г. Чебоксары, ул.139 стрелковой дивизии, 12. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17455,7 +17491,7 @@
   "stage": "Очный отбор: Челябинск, математика",
   "when": "29 ноября 2026, 12:00 местного времени; Физико-математический лицей № 31, г. Челябинск, ул. Володарского, 18. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17467,7 +17503,7 @@
   "stage": "Очно-заочные отборочные туры на базе филиалов НИЯУ МИФИ",
   "when": "ноябрь 2026",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/about",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17479,7 +17515,7 @@
   "stage": "Дистанционный отбор Росатома по физике и математике",
   "when": "10–28 декабря 2026, до 23:59 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/distantsionnyy-otbor-prodlen-do-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17491,7 +17527,7 @@
   "stage": "Подведение итогов отборочных туров",
   "when": "до 31 января 2027; апелляция через личный кабинет в течение двух дней после публикации результатов",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17503,7 +17539,7 @@
   "stage": "Заключительный тур по математике",
   "when": "7 февраля 2027; 7–10 классы 3 часа, 11 класс 4 часа; начало и региональные площадки пока не опубликованы",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/final",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17515,7 +17551,7 @@
   "stage": "Отборочный тур по математике, очно в Москве",
   "when": "29 ноября 2026, НИЯУ МИФИ: 9 и 11 классы — 10:00, 7, 8 и 10 классы — 15:00 местного времени",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17527,7 +17563,7 @@
   "stage": "Очный отбор по физике",
   "when": "27 сентября 2026; тур завершён",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/about",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17539,7 +17575,7 @@
   "stage": "Очный отбор: Арзамас, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Арзамасский политехнический институт, ул. Калинина, 19",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17551,7 +17587,7 @@
   "stage": "Очный отбор: Белгород, физика",
   "when": "28 ноября 2026, 10:00 местного времени; БГТУ им. Шухова, г. Белгород, ул. Костюкова, 46",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17563,7 +17599,7 @@
   "stage": "Очный отбор: Брянск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; ГБОУ «Брянский городской лицей №1 имени А. С. Пушкина», г. Брянск, ул. Советская, д. 98",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17575,7 +17611,7 @@
   "stage": "Очный отбор: Владимир, физика",
   "when": "28 ноября 2026, 10:00 местного времени; ВлГУ им. Столетовых, г. Владимир, проспект Строителей 3/7, к.3",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17587,7 +17623,7 @@
   "stage": "Очный отбор: Воронеж, физика",
   "when": "28 ноября 2026, 10:00 местного времени; ВГУ, г. Воронеж, Университетская площадь, 1, главный учебный корпус",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17599,7 +17635,7 @@
   "stage": "Очный отбор: Глазов, физика",
   "when": "28 ноября 2026, 10:00 местного времени; МБОУ \"ФМЛ\", г. Глазов, ул. Кирова, 49",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17611,7 +17647,7 @@
   "stage": "Очный отбор: Дзержинск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Дзержинский политехнический институт, ул. Гайдара, 49",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17623,7 +17659,7 @@
   "stage": "Очный отбор: Иваново, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Лицей №33, г. Иваново, ул. Багаева, 38/17. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17635,7 +17671,7 @@
   "stage": "Очный отбор: Иркутск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Лицей №36 ОАО \"РЖД\", г. Иркутск, ул. Профсоюзная, 3",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17647,7 +17683,7 @@
   "stage": "Очный отбор: Казань, физика",
   "when": "28 ноября 2026, 10:00 местного времени; КНИТУ-КАИ, г. Казань, ул. Четаева, 18а",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17659,7 +17695,7 @@
   "stage": "Очный отбор: Калининград, физика",
   "when": "28 ноября 2026, 10:00 местного времени; БФУ им. Канта, г. Калининград, ул. Ал. Невского, 14, корпус № 1",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17671,7 +17707,7 @@
   "stage": "Очный отбор: Киров, физика",
   "when": "29 ноября 2026, 15:00 МСК; ЦДООШ, г. Киров, Октябрьский проспект, 87а",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17683,7 +17719,7 @@
   "stage": "Очный отбор: Красноярск, физика",
   "when": "28 ноября 2026, 14:30 местного времени; Физико-математическая школа СФУ, г. Красноярск, ул. Борисова, 5",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17695,7 +17731,7 @@
   "stage": "Очный отбор: Мурманск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Мурманский международный лицей, г. Мурманск, Ледокольный пр., 23",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17707,7 +17743,7 @@
   "stage": "Очный отбор: Нижний Новгород, физика",
   "when": "28 ноября 2026, 10:00 местного времени; 6-й корпус НГТУ, г. Нижний Новгород, ул. Казанское шоссе, 12",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17719,7 +17755,7 @@
   "stage": "Очный отбор: Новосибирск, физика",
   "when": "28 ноября 2026, 14:00 местного времени; НГТУ, г. Новосибирск, пр. Карла Маркса, 20, корпус 6 (физика), корпус 2 (математика)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17731,7 +17767,7 @@
   "stage": "Очный отбор: Омск, физика",
   "when": "28 ноября 2026, 13:00 местного времени; БОУ города Омска \"Лицей №64, г. Омск, ул. Чкалова, 3",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17743,7 +17779,7 @@
   "stage": "Очный отбор: Оренбург, физика",
   "when": "28 ноября 2026, 12:00 местного времени; МОАУ ФМЛ, г. Оренбург, ул. Советская, 24",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17755,7 +17791,7 @@
   "stage": "Очный отбор: Пермь, физика",
   "when": "28 ноября 2026, 12:00 местного времени; Школа №146, г. Пермь, ул. Уральская, 110 ОБЯЗАТЕЛЬНО ВТОРАЯ ОБУВЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17767,7 +17803,7 @@
   "stage": "Очный отбор: Псков, физика",
   "when": "28 ноября 2026, 10:00 местного времени; ПГУ, г. Псков, ул. Льва Толстого, д. 6а (вход со стороны ул. Плехановский Посад)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17779,7 +17815,7 @@
   "stage": "Очный отбор: Рязань, физика",
   "when": "28 ноября 2026, 12:00 местного времени; Школа №39 \"Центр физико-математического образования\", г. Рязань, ул. Первомайский проспект, д.62 к.1",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17791,7 +17827,7 @@
   "stage": "Очный отбор: Самара, физика",
   "when": "28 ноября 2026, 14:00 местного времени; Самарский региональный центр для одаренных детей, г. Самара, ул. Черемшанская, 70",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17803,7 +17839,7 @@
   "stage": "Очный отбор: Саранск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; ГБОУ РМ \"Республиканский лицей\", г. Саранск, ул. Московская, 46",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17815,7 +17851,7 @@
   "stage": "Очный отбор: Сергиев Посад, физика",
   "when": "28 ноября 2026, 10:00 местного времени; ГБОУ МО СП ФМЛ, Московская область, Сергиево-Посадский городской округ, город Сергиев Посад, микрорайон Семхоз, улица Хотьковская, дом 33в. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17827,7 +17863,7 @@
   "stage": "Очный отбор: Смоленск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; СФ МЭИ, г. Смоленск, Энергетический пр., 1",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17839,7 +17875,7 @@
   "stage": "Очный отбор: Сириус, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Краснодарский край, федеральная территория Сириус,ул. Международная, 10. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17851,7 +17887,7 @@
   "stage": "Очный отбор: Ставрополь, физика",
   "when": "28 ноября 2026, 09:00 местного времени; г. Ставрополь, ул. Мира, 460 (физика: 7-8 классы); Региональный центр \"Сириус 26\", г. Ставрополь, ул. Артема, 6 (физика: 9-11 классы, математика: все классы)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17863,7 +17899,7 @@
   "stage": "Очный отбор: Тамбов, физика",
   "when": "28 ноября 2026, 12:00 местного времени; Лицей №14, г. Тамбов, ул. Мичуринская, 112 В",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17875,7 +17911,7 @@
   "stage": "Очный отбор: Тула, физика",
   "when": "28 ноября 2026, 14:00 местного времени; Лицей №2, г. Тула, ул. Галкина, дом 14",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17887,7 +17923,7 @@
   "stage": "Очный отбор: Тюмень, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Физико-математическая школа, г. Тюмень, ул. 30 лет Победы, 102. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17899,7 +17935,7 @@
   "stage": "Очный отбор: Удомля, физика",
   "when": "28 ноября 2026, 10:00 местного времени; МБОУ УСОШ №4, г. Удомля, пер. Автодорожный, д. 1а",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17911,7 +17947,7 @@
   "stage": "Очный отбор: Усть-Лабинск, физика",
   "when": "28 ноября 2026, 10:00 местного времени; Первый университетский лицей имени Н.И. Лобачевского, г. Усть-Лабинск, ул. им. Марии Овсянниковой, д. 20",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17923,7 +17959,7 @@
   "stage": "Очный отбор: Уфа, физика",
   "when": "28 ноября 2026, 12:00 местного времени; УУНиТ, г. Уфа, ул. Карла Маркса, д 12, к. 9, вход со стороны Гостиного двора. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17935,7 +17971,7 @@
   "stage": "Очный отбор: Чебоксары, физика",
   "when": "28 ноября 2026, 10:00 местного времени; МАОУ \"Лицей №3\", г. Чебоксары, ул.139 стрелковой дивизии, 12. МЕСТА ЗАКОНЧИЛИСЬ",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17947,7 +17983,7 @@
   "stage": "Очный отбор: Челябинск, физика",
   "when": "28 ноября 2026, 15:00 местного времени; Физико-математический лицей № 31, г. Челябинск, ул. Володарского, 18",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/qualification#regional-venues-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17959,7 +17995,7 @@
   "stage": "Заключительный тур по физике",
   "when": "6 февраля 2027; 7–11 классы, 3 часа; начало и региональные площадки пока не опубликованы",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom/stages/final",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17971,7 +18007,7 @@
   "stage": "Опубликованы баллы очного регионального отбора: Росатом по физике",
   "when": "24 декабря 2026",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17983,7 +18019,7 @@
   "stage": "Запрос на пересканирование работы: Росатом по физике",
   "when": "25 декабря 2026, до 17:00 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -17995,8 +18031,20 @@
   "stage": "Апелляция по очному региональному отбору: Росатом по физике",
   "when": "26 декабря 2026, до 17:00 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-2026",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 70,
+  "order_n": 52,
+  "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
+  "kind": "этап",
+  "stage": "Оставшиеся баллы очного отбора (Росатом по физике)",
+  "when": "28 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -18007,7 +18055,7 @@
   "stage": "Запрос на пересканирование (результаты от 28 декабря): Росатом по физике",
   "when": "29 декабря 2026, до 14:00 МСК; Владимир — все классы, Казань, Киров, Новосибирск, Омск и Уфа — 9 класс (результаты от 28 декабря)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -18019,7 +18067,7 @@
   "stage": "Апелляция (результаты от 28 декабря): Росатом по физике",
   "when": "30 декабря 2026, до 14:00 МСК; Владимир — все классы, Казань, Киров, Новосибирск, Омск и Уфа — 9 класс (результаты от 28 декабря)",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -18029,9 +18077,9 @@
   "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
   "kind": "регистрация",
   "stage": "",
-  "when": "Дистанционный отбор: 11 ноября 2026, 14:00 МСК — 30 ноября 2026, 23:59 МСК; отбор завершён, новый срок записи не объявлен.",
+  "when": "Вторая волна отбора по информатике началась 28 декабря. Решения принимают до 23:59 МСК 13 января 2027 года. Таймера нет. Можно сделать перерыв и вернуться к задачам в другой день.",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom_it",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -18043,7 +18091,7 @@
   "stage": "Дистанционный отбор Росатома по информатике",
   "when": "11 ноября 2026, 14:00 МСК — 30 ноября 2026, 23:59 МСК",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom_it",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
@@ -18055,8 +18103,20 @@
   "stage": "Результаты первой волны Росатома по информатике",
   "when": "25 декабря 2026",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-informatika-itogi-pervoy-volny-2026",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 70,
+  "order_n": 52,
+  "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
+  "kind": "этап",
+  "stage": "Вторая волна отбора Росатома по информатике",
+  "when": "28 декабря 2026 — 13 января 2027, до 23:59 МСК",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/rosatom-informatika-vtoraya-volna-2026-2027",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -18067,7 +18127,7 @@
   "stage": "Заключительный этап Росатома по информатике",
   "when": "30 января 2027",
   "confirmed": "да",
-  "checked_on": "2026-10-13",
+  "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/rosatom_it",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
