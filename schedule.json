@@ -6411,6 +6411,78 @@
   "n": 35,
   "order_n": 24,
   "name": "Многопредметная олимпиада «Юные таланты»",
+  "kind": "этап",
+  "stage": "Юные таланты: закрытие записи — Политология",
+  "when": "29 января 2027; 10-11 класс; Час закрытия заявки не указан.",
+  "confirmed": "да",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://olymp.psu.ru/olympiads/political-science",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 35,
+  "order_n": 24,
+  "name": "Многопредметная олимпиада «Юные таланты»",
+  "kind": "этап",
+  "stage": "Юные таланты: отбор — Политология",
+  "when": "30–31 января 2027; 10-11 класс; Общий календарь называет дни туров; профиль пока пишет «сроки будут объявлены». Дни туров предварительные.",
+  "confirmed": "нет",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://olymp.psu.ru/schedule",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 35,
+  "order_n": 24,
+  "name": "Многопредметная олимпиада «Юные таланты»",
+  "kind": "этап",
+  "stage": "Юные таланты: финал — Политология",
+  "when": "13 февраля 2027; 10-11 класс; Общий календарь называет дни туров; профиль пока пишет «сроки будут объявлены». Дни туров предварительные.",
+  "confirmed": "нет",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://olymp.psu.ru/schedule",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 35,
+  "order_n": 24,
+  "name": "Многопредметная олимпиада «Юные таланты»",
+  "kind": "этап",
+  "stage": "Юные таланты: закрытие записи — Социология",
+  "when": "7 февраля 2027; 8-11 класс; Час закрытия заявки не указан.",
+  "confirmed": "да",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://olymp.psu.ru/olympiads/sociology",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 35,
+  "order_n": 24,
+  "name": "Многопредметная олимпиада «Юные таланты»",
+  "kind": "этап",
+  "stage": "Юные таланты: отбор — Социология",
+  "when": "5 февраля 2027, 00:00 МСК — 7 февраля 2027, 22:00 МСК; 8-11 класс; Профиль и общий календарь совпали. Участники: 8–11 классы, I–II курсы СПО.",
+  "confirmed": "да",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://olymp.psu.ru/schedule",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 35,
+  "order_n": 24,
+  "name": "Многопредметная олимпиада «Юные таланты»",
+  "kind": "этап",
+  "stage": "Юные таланты: финал — Социология",
+  "when": "27 февраля 2027, 08:00–13:00 МСК; 8-11 класс; Профиль и общий календарь совпали. Участники: 8–11 классы, I–II курсы СПО.",
+  "confirmed": "да",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://olymp.psu.ru/schedule",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/mnogopredmetnaya-yunye-talanty-35?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 35,
+  "order_n": 24,
+  "name": "Многопредметная олимпиада «Юные таланты»",
   "kind": "регистрация",
   "stage": "",
   "when": "Интернет-тур завершился 16 декабря. Критерии, ответы и форма апелляции доступны в личном кабинете АНОД.",
@@ -8501,10 +8573,10 @@
   "name": "Московская олимпиада школьников",
   "kind": "этап",
   "stage": "МОШ по труду ТТиТТ: заключительный этап",
-  "when": "14 марта 2027; 7-8 класс; Приглашают успешно выступивших на отборе и победителей/призёров финала прошлого сезона; часы не опубликованы.",
+  "when": "14 марта 2027; 7-8 класс; Окончательные баллы доступны в Сириус.Онлайн. На финал 14 марта приглашены участники с 34 баллами и выше и победители и призёры финала прошлого года.",
   "confirmed": "да",
   "checked_on": "2026-10-28",
-  "organizer_url": "https://mos.cpm.moscow/api/news/4765",
+  "organizer_url": "https://mos.cpm.moscow/news/4779",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -9356,7 +9428,7 @@
   "when": "28 февраля 2027",
   "confirmed": "да",
   "checked_on": "2026-10-18",
-  "organizer_url": "https://mos.cpm.moscow/api/news/4770",
+  "organizer_url": "https://mos.cpm.moscow/news/4778",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -9368,7 +9440,7 @@
   "when": "27 февраля 2027",
   "confirmed": "да",
   "checked_on": "2026-10-18",
-  "organizer_url": "https://mos.cpm.moscow/api/news/4770",
+  "organizer_url": "https://mos.cpm.moscow/news/4778",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -9488,7 +9560,7 @@
   "when": "14 марта 2027",
   "confirmed": "да",
   "checked_on": "2026-10-23",
-  "organizer_url": "https://mos.cpm.moscow/api/news/4756",
+  "organizer_url": "https://mos.cpm.moscow/news/4777",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/moskovskaya-37?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -13493,10 +13565,10 @@
   "name": "Олимпиада школьников «Физтех»",
   "kind": "этап",
   "stage": "Профиль «научно-технический» («Старт в науку»): заключительный этап",
-  "when": "27 марта — 4 апреля 2027 года, очно в г. Долгопрудный (start.mipt.ru)",
-  "confirmed": "да",
+  "when": "предварительно 29 марта — 4 апреля 2027; в прежнем графике начало 27 марта, точный день для 9–11 классов уточняется",
+  "confirmed": "нет",
   "checked_on": "2026-10-26",
-  "organizer_url": "https://olymp-online.mipt.ru/",
+  "organizer_url": "https://start.mipt.ru/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -13593,6 +13665,42 @@
   "confirmed": "да",
   "checked_on": "2026-10-26",
   "organizer_url": "https://olymp-online.mipt.ru/articles/182",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 54,
+  "order_n": 38,
+  "name": "Олимпиада школьников «Физтех»",
+  "kind": "этап",
+  "stage": "Старт в науку: тестирование младшей группы",
+  "when": "с 15 ноября 2026; 7-8 класс",
+  "confirmed": "да",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://t.me/abitu_mipt/362",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 54,
+  "order_n": 38,
+  "name": "Олимпиада школьников «Физтех»",
+  "kind": "этап",
+  "stage": "Старт в науку: окончание отбора младшей группы",
+  "when": "до 30 декабря 2026; час не указан; 7-8 класс; Необходимо загрузить исследовательскую работу и пройти тестирование.",
+  "confirmed": "да",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://t.me/abitu_mipt/407",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 54,
+  "order_n": 38,
+  "name": "Олимпиада школьников «Физтех»",
+  "kind": "этап",
+  "stage": "Старт в науку: младшая программа финала",
+  "when": "предварительно 27 марта — 4 апреля 2027; 7-8 класс; Период в индексированной редакции сайта. Прямое HTTPS-чтение не подтвердилось; уточняйте день и площадку.",
+  "confirmed": "нет",
+  "checked_on": "2026-12-30",
+  "organizer_url": "https://start.mipt.ru/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -13769,8 +13877,8 @@
   "name": "Олимпиада школьников «Физтех»",
   "kind": "этап",
   "stage": "Старт в науку: финал",
-  "when": "27 марта–4 апреля 2027",
-  "confirmed": "да",
+  "when": "предварительно 29 марта — 4 апреля 2027; в прежнем графике начало 27 марта, точный день для 9–11 классов уточняется",
+  "confirmed": "нет",
   "checked_on": "2026-10-26",
   "organizer_url": "https://start.mipt.ru/",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/fizteh-54?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
@@ -14081,10 +14189,10 @@
   "name": "Олимпиада школьников «Шаг в будущее»",
   "kind": "этап",
   "stage": "Научная видеовизитка инженерного профиля",
-  "when": "до 10 января 2027; час не указан",
+  "when": "до 13 января 2027 включительно; час не указан",
   "confirmed": "да",
   "checked_on": "2026-10-26",
-  "organizer_url": "https://olymp.bmstu.ru/ru/engeneering-olymp",
+  "organizer_url": "https://t.me/olymp_bmstu/1055",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/shag-buduschee-55?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
@@ -14165,7 +14273,7 @@
   "name": "Олимпиада школьников «Шаг в будущее»",
   "kind": "регистрация",
   "stage": "",
-  "when": "Физика: волны отбора 23–25 октября и 5–7 декабря 2026. Научная видеовизитка инженерного профиля до 10 января 2027.",
+  "when": "Физика: волны отбора 23–25 октября и 5–7 декабря 2026. Научная видеовизитка инженерного профиля до 13 января 2027.",
   "confirmed": "да",
   "checked_on": "2026-10-26",
   "organizer_url": "https://olymp.bmstu.ru/ru/physics-olymp",
