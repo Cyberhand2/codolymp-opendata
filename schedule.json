@@ -4236,6 +4236,30 @@
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {
+  "n": 18,
+  "order_n": 13,
+  "name": "Инженерная олимпиада школьников",
+  "kind": "этап",
+  "stage": "Проходные баллы дистанционного отбора: Инженерная олимпиада",
+  "when": "31 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/distantsionnyy-otbor-prohodnye-bally-2026-2027",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 18,
+  "order_n": 13,
+  "name": "Инженерная олимпиада школьников",
+  "kind": "этап",
+  "stage": "Допуск по очному региональному отбору: Инженерная олимпиада",
+  "when": "31 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-regiony-kriterii-ochnogo-otbora-2026-2027",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/inzhenernaya-18?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
   "n": 19,
   "order_n": 14,
   "name": "Интернет-олимпиада школьников по физике",
@@ -17704,6 +17728,18 @@
   "order_n": 52,
   "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
   "kind": "этап",
+  "stage": "Проходные баллы дистанционного отбора: Росатом по математике",
+  "when": "31 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/distantsionnyy-otbor-prohodnye-bally-2026-2027",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 70,
+  "order_n": 52,
+  "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
+  "kind": "этап",
   "stage": "Очный отбор по физике",
   "when": "27 сентября 2026; тур завершён",
   "confirmed": "да",
@@ -18213,6 +18249,30 @@
   "confirmed": "да",
   "checked_on": "2026-12-29",
   "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-iosh-regiony-rezultaty-28-dekabrya-2026",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 70,
+  "order_n": 52,
+  "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
+  "kind": "этап",
+  "stage": "Проходные баллы дистанционного отбора: Росатом по физике",
+  "when": "31 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/distantsionnyy-otbor-prohodnye-bally-2026-2027",
+  "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
+ },
+ {
+  "n": 70,
+  "order_n": 52,
+  "name": "Отраслевая физико-математическая олимпиада школьников «Росатом»",
+  "kind": "этап",
+  "stage": "Проходные баллы очного регионального отбора: Росатом по физике",
+  "when": "31 декабря 2026",
+  "confirmed": "да",
+  "checked_on": "2026-12-29",
+  "organizer_url": "https://olymp.mephi.ru/news/rosatom-fizika-regiony-kriterii-ochnogo-otbora-2026-2027",
   "codolymp_url": "https://codolymp.ru/postuplenie/olimpiada/otraslevaya-fiziko-matematicheskaya-rosatom-70?utm_source=opendata&utm_medium=referral&utm_campaign=schedule"
  },
  {

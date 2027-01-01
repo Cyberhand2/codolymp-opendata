@@ -3,7 +3,7 @@
   "license": "CC BY 4.0",
   "repository": "https://github.com/Cyberhand2/codolymp-opendata",
   "attribution": "При использовании укажите источник: Кодолимп, https://codolymp.ru/otkrytye-dannye",
-  "built_on": "2026-12-31",
+  "built_on": "2027-01-01",
   "datasets": [
     {
       "id": "perechen",
@@ -41,7 +41,7 @@
       "id": "schedule",
       "title": "Календарь сезона 2026/27: регистрации и этапы",
       "source": "сайты организаторов, сверка построчно",
-      "rows": 1614,
+      "rows": 1619,
       "files": [
         "schedule.json",
         "schedule.csv"
